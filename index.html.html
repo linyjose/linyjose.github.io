@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liny Jose | Software Engineer Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f6f9;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #172033;
+      color: #fff;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 44px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+    }
+
+    header h2 {
+      font-size: 22px;
+      font-weight: normal;
+      margin-bottom: 20px;
+      color: #dbeafe;
+    }
+
+    header p {
+      max-width: 850px;
+      margin: 0 auto;
+      font-size: 17px;
+    }
+
+    nav {
+      background: #0f172a;
+      padding: 14px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+
+    section {
+      background: #fff;
+      margin-bottom: 25px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h2.section-title {
+      color: #172033;
+      margin-bottom: 20px;
+      padding-bottom: 8px;
+      border-bottom: 3px solid #2563eb;
+      display: inline-block;
+    }
+
+    .summary {
+      font-size: 17px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .skill-box {
+      background: #f8fafc;
+      border-left: 4px solid #2563eb;
+      padding: 16px;
+      border-radius: 8px;
+    }
+
+    .skill-box h3 {
+      margin-bottom: 8px;
+      color: #1e3a8a;
+      font-size: 17px;
+    }
+
+    .timeline-item {
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .timeline-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .timeline-item h3 {
+      color: #1f2937;
+      margin-bottom: 5px;
+    }
+
+    .timeline-item .period {
+      color: #2563eb;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .project-card {
+      background: #f8fafc;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .project-card h3 {
+      color: #1e3a8a;
+      margin-bottom: 10px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 15px;
+    }
+
+    .contact-card {
+      background: #f8fafc;
+      padding: 18px;
+      border-radius: 8px;
+      border-left: 4px solid #2563eb;
+    }
+
+    .contact-card strong {
+      display: block;
+      color: #1f2937;
+      margin-bottom: 5px;
+    }
+
+    footer {
+      text-align: center;
+      background: #172033;
+      color: #fff;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 11px 22px;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: #1d4ed8;
+    }
+
+    @media (max-width: 700px) {
+      header h1 {
+        font-size: 34px;
+      }
+
+      header h2 {
+        font-size: 18px;
+      }
+
+      nav a {
+        display: block;
+        margin: 8px 0;
+      }
+
+      section {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Liny Jose</h1>
+    <h2>Software Engineer / Senior Software Engineer</h2>
+    <p>
+      Experienced software professional with expertise in C#, ASP.NET, Ext.NET,
+      JavaScript, SQL Server, automation testing, enterprise application support,
+      and project delivery.
+    </p>
+    <a class="button" href="#contact">Contact Me</a>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main class="container">
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="summary">
+        I am a Software Engineer / Senior Software Engineer based in Bengaluru, India.
+        I currently work with Allyn International, developing and maintaining enterprise
+        web applications using C#, ASP.NET, Ext.NET, JavaScript, and SQL Server.
+        My work includes backend development, bug fixing, feature enhancements,
+        production support, SQL query optimization, automation testing, and unit testing.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>Programming Languages</h3>
+          <p>C#, JavaScript, SQL, VB.NET</p>
+        </div>
+        <div class="skill-box">
+          <h3>Frameworks & Technologies</h3>
+          <p>ASP.NET, Ext.NET, .NET Framework, Selenium, HTML, CSS</p>
+        </div>
+        <div class="skill-box">
+          <h3>Databases</h3>
+          <p>Microsoft SQL Server, Oracle, MySQL</p>
+        </div>
+        <div class="skill-box">
+          <h3>Testing</h3>
+          <p>Selenium Automation Testing, Eye Automation, Unit Testing</p>
+        </div>
+        <div class="skill-box">
+          <h3>Tools</h3>
+          <p>TeamCity, Tortoise SVN, ReSharper, MyGeneration Tool, Visual Studio</p>
+        </div>
+        <div class="skill-box">
+          <h3>Version Control & Cloud</h3>
+          <p>SVN, GitHub, BitBucket, AWS, Azure</p>
+        </div>
+        <div class="skill-box">
+          <h3>Project Practices</h3>
+          <p>JIRA, Agile Methodologies, SDLC</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2 class="section-title">Professional Experience</h2>
+
+      <div class="timeline-item">
+        <h3>Allyn International – Software Engineer / Senior Software Engineer</h3>
+        <p class="period">2022 – Present</p>
+        <ul>
+          <li>Developing and maintaining enterprise web applications using C#, ASP.NET, and Ext.NET.</li>
+          <li>Working on backend development, bug fixing, feature enhancements, and production support.</li>
+          <li>Writing and optimizing SQL queries and stored procedures in SQL Server.</li>
+          <li>Performing automation testing using Selenium and supporting unit testing activities.</li>
+          <li>Working with TeamCity for build and deployment support.</li>
+          <li>Managing source code using Tortoise SVN.</li>
+          <li>Using ReSharper and MyGeneration Tool for code productivity and code generation.</li>
+          <li>Collaborating with QA teams, business analysts, and developers in Agile environments.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <h3>COPODEALS L.L.C, Dubai, UAE – Delivery / Project Manager</h3>
+        <p class="period">2020 – 2022</p>
+        <ul>
+          <li>Managed end-to-end software project delivery and client communication.</li>
+          <li>Handled project planning, scope management, resource allocation, and delivery tracking.</li>
+          <li>Managed AWS/Azure hosted applications and supported deployment activities.</li>
+          <li>Coordinated with development teams for ASP.NET Core, Entity Framework, API Integration, and Power BI solutions.</li>
+          <li>Led Agile ceremonies, sprint planning, and team coordination activities.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <h3>RBD Solutions, UAE – Engineering / Project Manager</h3>
+        <p class="period">2019 – 2020</p>
+        <ul>
+          <li>Managed internal and external software project execution.</li>
+          <li>Coordinated with stakeholders, vendors, and technical teams.</li>
+          <li>Handled project risk analysis, scheduling, resource planning, and customer communication.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Robust Information Systems, UAE – Senior System Analyst</h3>
+        <p class="period">2005 – 2013</p>
+        <ul>
+          <li>Led system analysis, software enhancement, and application support activities.</li>
+          <li>Developed and customized reports and enterprise software modules.</li>
+          <li>Worked on software integrations, system upgrades, and technical troubleshooting.</li>
+          <li>Created technical specifications and coordinated with development teams.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Key Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Enterprise Web Application Development</h3>
+          <p>
+            Development and maintenance of enterprise applications using C#,
+            ASP.NET, Ext.NET, JavaScript, SQL Server, and TeamCity.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>E-Commerce Solution</h3>
+          <p>
+            Worked on e-commerce solutions using ASP.NET Core, Entity Framework,
+            Power BI, and Azure hosting.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>REST API Integration</h3>
+          <p>
+            Supported REST API integration solutions for retail sales automation systems.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Online Shopping & Coupon Platform</h3>
+          <p>
+            Worked on an online shopping and coupon management platform for Copodeals LLC.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2 class="section-title">Education & Certifications</h2>
+      <h3>Education</h3>
+      <ul>
+        <li>Master in Computer Management – Pune University, India</li>
+        <li>Higher Diploma in Software Engineering – APTECH, India</li>
+      </ul>
+
+      <h3 style="margin-top: 20px;">Certifications</h3>
+      <ul>
+        <li>Certificate Course in JDE Enterprise One</li>
+        <li>Programming with Microsoft Visual Basic .NET</li>
+        <li>Advanced WordPress Course</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <strong>Location</strong>
+          Bengaluru, India
+        </div>
+        <div class="contact-card">
+          <strong>Email</strong>
+          <a href="mailto:liny.jose@gmail.com">liny.jose@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <strong>Phone</strong>
+          +91 9916826855
+        </div>
+        <div class="contact-card">
+          <strong>LinkedIn</strong>
+          www.linkedin.com/in/linyjose
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Liny Jose. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
